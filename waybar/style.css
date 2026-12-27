@@ -13,7 +13,7 @@ window#waybar {
   /* background-color: #181825; */
   background-color: #111111;
   /* background-color: rgba(24, 24, 37, 0.6); */
-  border-top: 2px solid rgba(160, 160, 160, 0.8);
+  border-top: 2px solid rgba(240, 140, 40, 0.8);
 }
 
 #workspaces button {
@@ -51,6 +51,7 @@ window#waybar {
 #tray,
 #memory,
 #window,
+#language,
 #mpris {
   padding: 0.3rem 0.6rem;
   margin: 0.4rem 0.25rem;
@@ -110,6 +111,10 @@ window#waybar.empty #window {
 
 #custom-power {
   color: #b8b8b8;
+}
+
+#language {
+  color: #898989;
 }
 
 tooltip {
